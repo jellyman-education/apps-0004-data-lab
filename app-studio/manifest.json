@@ -85,6 +85,42 @@
       "description": "Review the generated output and download the dataset.",
       "image": "screenshots/screenshot-04.jpg",
       "assetId": "data-lab-4"
+    },
+    {
+      "title": "Space mission scenario",
+      "description": "Choose a fictional space mission project and a Tableau-focused learning brief.",
+      "image": "screenshots/screenshot-05.jpg",
+      "assetId": "data-lab-5"
+    },
+    {
+      "title": "Repeatable dataset structure",
+      "description": "Configure 25,000 rows, a repeatable seed, and related tables.",
+      "image": "screenshots/screenshot-06.jpg",
+      "assetId": "data-lab-6"
+    },
+    {
+      "title": "Data cleaning challenge",
+      "description": "Introduce deliberate missing values and duplicates for practice.",
+      "image": "screenshots/screenshot-07.jpg",
+      "assetId": "data-lab-7"
+    },
+    {
+      "title": "Large dataset preview",
+      "description": "Inspect a generated mission dataset before downloading the full set.",
+      "image": "screenshots/screenshot-08.jpg",
+      "assetId": "data-lab-8"
+    },
+    {
+      "title": "Related table preview",
+      "description": "Select a supporting vehicle table and inspect its records.",
+      "image": "screenshots/screenshot-09.jpg",
+      "assetId": "data-lab-9"
+    },
+    {
+      "title": "Online education scenario",
+      "description": "Set up an advanced Excel exercise based on fictional enrolments and revenue.",
+      "image": "screenshots/screenshot-10.jpg",
+      "assetId": "data-lab-10"
     }
   ]
 }
