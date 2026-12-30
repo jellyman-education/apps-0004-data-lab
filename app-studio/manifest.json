@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "data-lab",
+  "category": "Data & Visualisation",
+  "name": "Jellyman Data Lab",
+  "icon": "⚗",
+  "tagline": "Generate realistic synthetic datasets for hands-on analytics practice.",
+  "purpose": "Create repeatable, downloadable practice datasets for Excel, SQL and Tableau without having to source or manually invent records. Choose a fictional scenario, control the structure and quality of the data, then export data and lesson context.",
+  "features": [
+    "Gaming campaigns, space missions and online education scenarios",
+    "10 to 100,000 main-table rows",
+    "Related preset tables and reproducible random seeds",
+    "Optional missing values, duplicates, outliers and inconsistent categories",
+    "CSV or JSON export with a lesson brief"
+  ],
+  "steps": [
+    [
+      "Select a scenario",
+      "Choose a domain that matches the analytical problem you want to practise."
+    ],
+    [
+      "Configure the structure",
+      "Select row volume, seed, date and currency settings and related tables where available."
+    ],
+    [
+      "Set data quality",
+      "Use clean data for foundational lessons, or introduce specific issues for cleaning exercises."
+    ],
+    [
+      "Generate and inspect",
+      "Review sample records and the generated context before exporting."
+    ],
+    [
+      "Analyse the output",
+      "Download CSV or JSON files and load them into your preferred analytics tool."
+    ]
+  ],
+  "repository": "https://github.com/jellyman-education/jellyman-data-lab",
+  "launchUrl": "https://jellyman-education.github.io/jellyman-data-lab/",
+  "version": null,
+  "releaseNote": "Live site verified 30 December 2026",
+  "audience": "Students, tutors, course creators and analysts looking for realistic practice data.",
+  "why": "Students can practise the full analytical workflow without sharing confidential or real customer information.",
+  "requirements": "A browser to generate and download data; Excel, SQL or Tableau for analysis. No AI account or sign-in is required.",
+  "examples": [
+    [
+      "Campaign performance analysis",
+      "A student needs practice analysing marketing campaign performance.",
+      "Select the gaming campaigns scenario, generate a manageable dataset and use Tableau or SQL to compare campaign outcomes.",
+      "A synthetic dataset and a realistic practice brief for a marketing analysis."
+    ],
+    [
+      "Data cleaning exercise",
+      "An instructor wants a class to practise identifying data-quality problems.",
+      "Configure missing values, duplicates, outliers and inconsistent categories, and share the resulting files with students.",
+      "Repeatable dirty data for cleaning and validation exercises."
+    ]
+  ],
+  "tips": [
+    "Reuse the same seed when you need reproducible class exercises.",
+    "Start with small datasets before increasing row volumes.",
+    "All records are synthetic; they should not be interpreted as real business performance."
+  ],
+  "screenshots": [
+    {
+      "title": "Scenario selection",
+      "description": "Choose a fictional business or analytical domain.",
+      "image": "screenshots/screenshot-01.jpg",
+      "assetId": "data-lab-1"
+    },
+    {
+      "title": "Dataset structure",
+      "description": "Configure data volume, structure and generation settings.",
+      "image": "screenshots/screenshot-02.jpg",
+      "assetId": "data-lab-2"
+    },
+    {
+      "title": "Data quality",
+      "description": "Control whether the dataset is clean or includes deliberate quality issues.",
+      "image": "screenshots/screenshot-03.jpg",
+      "assetId": "data-lab-3"
+    },
+    {
+      "title": "Generated results",
+      "description": "Review the generated output and download the dataset.",
+      "image": "screenshots/screenshot-04.jpg",
+      "assetId": "data-lab-4"
+    }
+  ]
+}
